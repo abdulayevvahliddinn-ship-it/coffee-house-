@@ -1,0 +1,6 @@
+{
+  "name": "COFFEE HOUSE",
+  "description": "Yangi qovurilgan donlardan tayyorlangan mualliflik espressosi va shinam mehmondo‘stlikni taqdim etuvchi maxsus qahvaxona.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
